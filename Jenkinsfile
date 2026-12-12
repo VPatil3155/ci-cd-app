@@ -1,4 +1,4 @@
-pipeline {
+hipipeline {
     agent any
 
     environment {
